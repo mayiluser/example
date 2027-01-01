@@ -1,14 +1,1 @@
-{
-"type": "masque",
-"tag": "WARP MASQUE H3",
-"vhttp": "h3",
-"device": {
-"private_key": "MHcCAQEEIBst7307bZ/7nS0bms2LBCTyZpQs1Ry8s6Ue7mu8Ds9coAoGCCqGSM49AwEHoUQDQgAEXpgamvIqnNSx78eaB9Rwk/OTdonHToDkEZhbke29G7PE418FXad4/ElbyGHsaoXHpAsgyXaQVA/uylapmXZ5cg==",
-"ipv4": "172.16.0.2",
-"ipv6": "2606:4700:110:8e31:9268:aaa2:717c:5f36",
-"endpoint_v4": "162.159.198.2:443"
-},
-"scanner": {
-"enabled": true
-}
-}
+wireguard://uMfLJuRsTQduQhmwheGlz0CPC37EJ1iiQkq0ubphL2I%3D@[2a00:1098:2b::1:a29f:c001]:2408?address=172.16.0.2%2F32%2C2606%3A4700%3A110%3A88e7%3A3346%3A831%3Ac87c%3A96e4%2F128&allowedips=0.0.0.0%2F0%2C%3A%3A%2F0&keepalive=25&mtu=1200&publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D#WARP%20NAT64%20%F0%9F%87%B3%F0%9F%87%B103:57 PM
