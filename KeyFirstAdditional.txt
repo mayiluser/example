@@ -1,15 +1,5 @@
 {  
   {
-  "tag": "WARP 2 auto",
-  "type": "urltest",
-  "outbounds": "Состав определяется при сборке",
-  "url": "https://cp.cloudflare.com/generate_204",
-  "interval": "15m",
-  "tolerance": 50,
-  "idle_timeout": "30m",
-  "interrupt_exist_connections": false
-  },
-  {
   "type": "masque",
   "tag": "WARP MASQUE 🇳🇱 2",
   "server": "162.159.198.2",
