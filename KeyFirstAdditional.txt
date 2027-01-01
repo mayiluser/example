@@ -1,106 +1,112 @@
-{  
-  {
-  "type": "masque",
-  "tag": "WARP MASQUE 🇳🇱 2",
-  "server": "162.159.198.2",
-  "server_port": 443,
-  "profile": "cloudflare",
-  "vhttp": "h3",
-  "private_key": "MHcCAQEEIBst7307bZ/7nS0bms2LBCTyZpQs1Ry8s6Ue7mu8Ds9coAoGCCqGSM49AwEHoUQDQgAEXpgamvIqnNSx78eaB9Rwk/OTdonHToDkEZhbke29G7PE418FXad4/ElbyGHsaoXHpAsgyXaQVA/uylapmXZ5cg==",
-  "public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
-  "ip": "172.16.0.2/32",
-  "ipv6": "2606:4700:110:8e31:9268:aaa2:717c:5f36/128",
-  "tls": {
-  "server_name": "www.apple.com"
-  },
-  "mtu": 1150
-  },
-  {
-  "type": "wireguard",
-  "tag": "WARP WireGuard",
-  "mtu": 1280,
-  "address": [
-  "172.16.0.2/32",
-  "2606:4700:110:88e7:3346:831:c87c:96e4/128"
-  ],
-  "private_key": "uMfLJuRsTQduQhmwheGlz0CPC37EJ1iiQkq0ubphL2I=",
-  "peers": [
-  {
-  "address": "8.34.146.104",
-  "port": 1701,
-  "public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
-  "allowed_ips": [
-  "0.0.0.0/0",
-  "::/0"
-  ],
-  "persistent_keepalive_interval": 25
-  }
-  ],
-  "jc": 4,
-  "jmin": 40,
-  "jmax": 70,
-  "s1": 0,
-  "s2": 0,
-  "h1": 1,
-  "h2": 2,
-  "h3": 3,
-  "h4": 4,
-  "id": "rutube.ru",
-  "ip": "quic",
-  "ib": "chrome"
-  },
-  {
-  "type": "masque",
-  "tag": "WARP MASQUE 2",
-  "server": "162.159.198.2",
-  "server_port": 443,
-  "profile": "cloudflare",
-  "vhttp": "auto",
-  "private_key": "MHcCAQEEIBst7307bZ/7nS0bms2LBCTyZpQs1Ry8s6Ue7mu8Ds9coAoGCCqGSM49AwEHoUQDQgAEXpgamvIqnNSx78eaB9Rwk/OTdonHToDkEZhbke29G7PE418FXad4/ElbyGHsaoXHpAsgyXaQVA/uylapmXZ5cg==",
-  "public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
-  "ip": "172.16.0.2/32",
-  "ipv6": "2606:4700:110:8e31:9268:aaa2:717c:5f36/128",
-  "tls": {
-  "server_name": "www.apple.com"
-  },
-  "mtu": 1300
-  },
-  {
-  "type": "wireguard",
-  "tag": "WARP NAT64 🇳🇱",
-  "mtu": 1200,
-  "address": [
-  "172.16.0.2/32",
-  "2606:4700:110:88e7:3346:831:c87c:96e4/128"
-  ],
-  "private_key": "uMfLJuRsTQduQhmwheGlz0CPC37EJ1iiQkq0ubphL2I=",
-  "peers": [
-  {
-  "address": "2a00:1098:2b::1:a29f:c001",
-  "port": 2408,
-  "public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
-  "allowed_ips": [
-  "0.0.0.0/0",
-  "::/0"
-  ],
-  "persistent_keepalive_interval": 25
-  }
-  ]
-  },
-  {
-  "type": "masque",
-  "tag": "WARP MASQUE + NAT64 🇳🇱 2",
-  "server": "2a00:1098:2b::1:a29f:c602",
-  "server_port": 443,
-  "profile": "cloudflare",
-  "vhttp": "auto",
-  "private_key": "MHcCAQEEIBst7307bZ/7nS0bms2LBCTyZpQs1Ry8s6Ue7mu8Ds9coAoGCCqGSM49AwEHoUQDQgAEXpgamvIqnNSx78eaB9Rwk/OTdonHToDkEZhbke29G7PE418FXad4/ElbyGHsaoXHpAsgyXaQVA/uylapmXZ5cg==",
-  "public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
-  "ip": "172.16.0.2/32",
-  "ipv6": "2606:4700:110:8e31:9268:aaa2:717c:5f36/128",
-  "tls": {
-  "server_name": "www.apple.com"
-  },
-  "mtu": 1150
-  }
+{
+"outbounds": [
+{
+"type": "urltest",
+"tag": "WARP AUTO",
+"outbounds": [
+"WARP MASQUE NL 2",
+"WARP WireGuard",
+"WARP MASQUE 2",
+"WARP NAT64",
+"WARP MASQUE NAT64 NL 2"
+],
+"url": "https://cp.cloudflare.com/generate_204",
+"interval": "15m",
+"tolerance": 50,
+"idle_timeout": "30m",
+"interrupt_exist_connections": false
+},
+{
+"type": "masque",
+"tag": "WARP MASQUE NL 2",
+"server": "162.159.198.2",
+"server_port": 443,
+"profile": "cloudflare",
+"vhttp": "h3",
+"private_key": "REPLACE_WITH_YOUR_MASQUE_PRIVATE_KEY",
+"public_key": "REPLACE_WITH_YOUR_MASQUE_PUBLIC_KEY",
+"ip": "172.16.0.2/32",
+"ipv6": "2606:4700:110:8e31:9268:aaa2:717c:5f36/128",
+"tls": {
+"server_name": "www.apple.com"
+},
+"mtu": 1150
+},
+{
+"type": "wireguard",
+"tag": "WARP WireGuard",
+"mtu": 1280,
+"address": [
+"172.16.0.2/32",
+"2606:4700:110:88e7:3346:831:c87c:96e4/128"
+],
+"private_key": "REPLACE_WITH_YOUR_WIREGUARD_PRIVATE_KEY",
+"peers": [
+{
+"address": "8.34.146.104",
+"port": 1701,
+"public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
+"allowed_ips": [
+"0.0.0.0/0",
+"::/0"
+],
+"persistent_keepalive_interval": 25
+}
+]
+},
+{
+"type": "masque",
+"tag": "WARP MASQUE 2",
+"server": "162.159.198.2",
+"server_port": 443,
+"profile": "cloudflare",
+"vhttp": "auto",
+"private_key": "REPLACE_WITH_YOUR_MASQUE_PRIVATE_KEY",
+"public_key": "REPLACE_WITH_YOUR_MASQUE_PUBLIC_KEY",
+"ip": "172.16.0.2/32",
+"ipv6": "2606:4700:110:8e31:9268:aaa2:717c:5f36/128",
+"tls": {
+"server_name": "www.apple.com"
+},
+"mtu": 1300
+},
+{
+"type": "wireguard",
+"tag": "WARP NAT64",
+"mtu": 1200,
+"address": [
+"172.16.0.2/32",
+"2606:4700:110:88e7:3346:831:c87c:96e4/128"
+],
+"private_key": "REPLACE_WITH_YOUR_WIREGUARD_PRIVATE_KEY",
+"peers": [
+{
+"address": "2a00:1098:2b::1:a29f:c001",
+"port": 2408,
+"public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
+"allowed_ips": [
+"0.0.0.0/0",
+"::/0"
+],
+"persistent_keepalive_interval": 25
+}
+]
+},
+{
+"type": "masque",
+"tag": "WARP MASQUE NAT64 NL 2",
+"server": "2a00:1098:2b::1:a29f:c602",
+"server_port": 443,
+"profile": "cloudflare",
+"vhttp": "auto",
+"private_key": "REPLACE_WITH_YOUR_MASQUE_PRIVATE_KEY",
+"public_key": "REPLACE_WITH_YOUR_MASQUE_PUBLIC_KEY",
+"ip": "172.16.0.2/32",
+"ipv6": "2606:4700:110:8e31:9268:aaa2:717c:5f36/128",
+"tls": {
+"server_name": "www.apple.com"
+},
+"mtu": 1150
+}
+]
 }
