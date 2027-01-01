@@ -25,7 +25,6 @@
 "vhttp": "h3",
 "private_key": "REPLACE_WITH_YOUR_MASQUE_PRIVATE_KEY",
 "public_key": "REPLACE_WITH_YOUR_MASQUE_PUBLIC_KEY",
-"ipv6": "2606:4700:110:8e31:9268:aaa2:717c:5f36/128",
 "tls": {
 "server_name": "www.apple.com"
 },
@@ -62,7 +61,6 @@
 "vhttp": "auto",
 "private_key": "REPLACE_WITH_YOUR_MASQUE_PRIVATE_KEY",
 "public_key": "REPLACE_WITH_YOUR_MASQUE_PUBLIC_KEY",
-"ipv6": "2606:4700:110:8e31:9268:aaa2:717c:5f36/128",
 "tls": {
 "server_name": "www.apple.com"
 },
@@ -99,7 +97,6 @@
 "vhttp": "auto",
 "private_key": "REPLACE_WITH_YOUR_MASQUE_PRIVATE_KEY",
 "public_key": "REPLACE_WITH_YOUR_MASQUE_PUBLIC_KEY",
-"ipv6": "2606:4700:110:8e31:9268:aaa2:717c:5f36/128",
 "tls": {
 "server_name": "www.apple.com"
 },
