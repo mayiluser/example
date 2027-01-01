@@ -21,8 +21,8 @@
 "server_port": 443,
 "profile": "cloudflare",
 "vhttp": "h3",
-"private_key": "ТВОЙ_MASQUE_PRIVATE_KEY",
-"public_key": "ТВОЙ_MASQUE_PUBLIC_KEY",
+"private_key": "MHcCAQEEIBst7307bZ/7nS0bms2LBCTyZpQs1Ry8s6Ue7mu8Ds9coAoGCCqGSM49AwEHoUQDQgAEXpgamvIqnNSx78eaB9Rwk/OTdonHToDkEZhbke29G7PE418FXad4/ElbyGHsaoXHpAsgyXaQVA/uylapmXZ5cg==",
+"public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
 "tls": {
 "server_name": "www.apple.com"
 },
@@ -36,7 +36,7 @@
 "172.16.0.2/32",
 "2606:4700:110:88e7:3346:831:c87c:96e4/128"
 ],
-"private_key": "ТВОЙ_WIREGUARD_PRIVATE_KEY",
+"private_key": "uMfLJuRsTQduQhmwheGlz0CPC37EJ1iiQkq0ubphL2I=",
 "peers": [
 {
 "address": "8.34.146.104",
@@ -57,8 +57,8 @@
 "server_port": 443,
 "profile": "cloudflare",
 "vhttp": "auto",
-"private_key": "ТВОЙ_MASQUE_PRIVATE_KEY",
-"public_key": "ТВОЙ_MASQUE_PUBLIC_KEY",
+"private_key": "MHcCAQEEIBst7307bZ/7nS0bms2LBCTyZpQs1Ry8s6Ue7mu8Ds9coAoGCCqGSM49AwEHoUQDQgAEXpgamvIqnNSx78eaB9Rwk/OTdonHToDkEZhbke29G7PE418FXad4/ElbyGHsaoXHpAsgyXaQVA/uylapmXZ5cg==",
+"public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
 "tls": {
 "server_name": "www.apple.com"
 },
@@ -72,7 +72,7 @@
 "172.16.0.2/32",
 "2606:4700:110:88e7:3346:831:c87c:96e4/128"
 ],
-"private_key": "ТВОЙ_WIREGUARD_PRIVATE_KEY",
+"private_key": "uMfLJuRsTQduQhmwheGlz0CPC37EJ1iiQkq0ubphL2I=",
 "peers": [
 {
 "address": "2a00:1098:2b::1:a29f:c001",
@@ -93,8 +93,8 @@
 "server_port": 443,
 "profile": "cloudflare",
 "vhttp": "auto",
-"private_key": "ТВОЙ_MASQUE_PRIVATE_KEY",
-"public_key": "ТВОЙ_MASQUE_PUBLIC_KEY",
+"private_key": "MHcCAQEEIBst7307bZ/7nS0bms2LBCTyZpQs1Ry8s6Ue7mu8Ds9coAoGCCqGSM49AwEHoUQDQgAEXpgamvIqnNSx78eaB9Rwk/OTdonHToDkEZhbke29G7PE418FXad4/ElbyGHsaoXHpAsgyXaQVA/uylapmXZ5cg==",
+"public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
 "tls": {
 "server_name": "www.apple.com"
 },
