@@ -1,25 +1,104 @@
 {
-"experimental": {
-"cache_file": {
-"enabled": true,
-"store_warp_config": true
-}
-},
-"endpoints": [
+"outbounds": [
 {
-"type": "warp",
+"type": "urltest",
 "tag": "WARP AUTO",
-"mode": "auto",
-"scanner": {
-"enabled": true
-},
-"masque": {
-"enabled": true,
-"vhttp": "auto"
-}
-}
+"outbounds": [
+"WARP MASQUE H3",
+"WARP WireGuard",
+"WARP MASQUE AUTO",
+"WARP WireGuard NAT64",
+"WARP MASQUE NAT64"
 ],
-"route": {
-"final": "WARP AUTO"
+"url": "https://cp.cloudflare.com/generate_204",
+"interval": "15m",
+"tolerance": 50
+},
+{
+"type": "masque",
+"tag": "WARP MASQUE H3",
+"server": "162.159.198.2",
+"server_port": 443,
+"profile": "cloudflare",
+"vhttp": "h3",
+"private_key": "ТВОЙ_MASQUE_PRIVATE_KEY",
+"public_key": "ТВОЙ_MASQUE_PUBLIC_KEY",
+"tls": {
+"server_name": "www.apple.com"
+},
+"mtu": 1150
+},
+{
+"type": "wireguard",
+"tag": "WARP WireGuard",
+"mtu": 1280,
+"address": [
+"172.16.0.2/32",
+"2606:4700:110:88e7:3346:831:c87c:96e4/128"
+],
+"private_key": "ТВОЙ_WIREGUARD_PRIVATE_KEY",
+"peers": [
+{
+"address": "8.34.146.104",
+"port": 1701,
+"public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
+"allowed_ips": [
+"0.0.0.0/0",
+"::/0"
+],
+"persistent_keepalive_interval": 25
 }
+]
+},
+{
+"type": "masque",
+"tag": "WARP MASQUE AUTO",
+"server": "162.159.198.2",
+"server_port": 443,
+"profile": "cloudflare",
+"vhttp": "auto",
+"private_key": "ТВОЙ_MASQUE_PRIVATE_KEY",
+"public_key": "ТВОЙ_MASQUE_PUBLIC_KEY",
+"tls": {
+"server_name": "www.apple.com"
+},
+"mtu": 1300
+},
+{
+"type": "wireguard",
+"tag": "WARP WireGuard NAT64",
+"mtu": 1200,
+"address": [
+"172.16.0.2/32",
+"2606:4700:110:88e7:3346:831:c87c:96e4/128"
+],
+"private_key": "ТВОЙ_WIREGUARD_PRIVATE_KEY",
+"peers": [
+{
+"address": "2a00:1098:2b::1:a29f:c001",
+"port": 2408,
+"public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
+"allowed_ips": [
+"0.0.0.0/0",
+"::/0"
+],
+"persistent_keepalive_interval": 25
+}
+]
+},
+{
+"type": "masque",
+"tag": "WARP MASQUE NAT64",
+"server": "2a00:1098:2b::1:a29f:c602",
+"server_port": 443,
+"profile": "cloudflare",
+"vhttp": "auto",
+"private_key": "ТВОЙ_MASQUE_PRIVATE_KEY",
+"public_key": "ТВОЙ_MASQUE_PUBLIC_KEY",
+"tls": {
+"server_name": "www.apple.com"
+},
+"mtu": 1150
+}
+]
 }
