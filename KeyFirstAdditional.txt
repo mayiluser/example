@@ -5,8 +5,8 @@
 "device": {
 "private_key": "MHcCAQEEIBst7307bZ/7nS0bms2LBCTyZpQs1Ry8s6Ue7mu8Ds9coAoGCCqGSM49AwEHoUQDQgAEXpgamvIqnNSx78eaB9Rwk/OTdonHToDkEZhbke29G7PE418FXad4/ElbyGHsaoXHpAsgyXaQVA/uylapmXZ5cg==",
 "public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
-"ipv4": "172.16.0.2",
-"ipv6": "2606:4700:110:8e31:9268:aaa2:717c:5f36",
+"ipv4": "172.16.0.2/32",
+"ipv6": "2606:4700:110:8e31:9268:aaa2:717c:5f36/128",
 "endpoint_v4": "162.159.198.2:443"
 },
 "scanner": {
